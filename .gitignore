@@ -1,0 +1,7 @@
+# Seul le site est publié : pas les outils, les maquettes ni le serveur local
+outils/
+maquettes/
+serveur.py
+Lancer Vamos.bat
+audio/signalements.json
+__pycache__/

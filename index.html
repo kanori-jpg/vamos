@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>¡Vamos! · espagnol</title>
+  <meta name="theme-color" content="#c1502e">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23c1502e'/%3E%3Ccircle cx='32' cy='32' r='16' fill='%23e2a23a'/%3E%3Ccircle cx='32' cy='32' r='9' fill='%23fbd77a'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Nunito:wght@400;600;700;800;900&family=Fredoka:wght@500;600;700&family=Pacifico&family=Patrick+Hand&family=Caveat:wght@500;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=16">
+  <link rel="stylesheet" href="themes.css?v=5">
+  <script>/* le thème avant l’affichage, pour éviter un éclair de l’ancien style */ try { const r = (JSON.parse(localStorage.getItem('vamos') || '{}').reglages) || {}; document.documentElement.dataset.theme = r.theme || 'fusion'; const h = new Date().getHours(); document.documentElement.dataset.moment = r.moment && r.moment !== 'auto' ? r.moment : (h >= 19 || h < 7 ? 'nuit' : 'jour'); } catch (e) {}</script>
+</head>
+<body>
+  <header class="entete">
+    <div class="entete-in">
+      <a class="marque" href="#/"><span class="soleil" aria-hidden="true"></span>¡Vamos!</a>
+      <nav class="nav" id="nav" aria-label="Menu principal"></nav>
+      <div class="compteurs" id="compteurs"></div>
+    </div>
+  </header>
+  <div class="frise" aria-hidden="true"></div>
+  <main id="app" class="page" tabindex="-1"></main>
+  <nav class="barre" id="barre" aria-label="Menu"></nav>
+
+  <script src="audio/sons.js?v=12"></script>
+  <script src="js/conjugaison.js?v=1"></script>
+  <script src="js/data_vocab.js?v=1"></script>
+  <script src="js/data_phrases.js?v=1"></script>
+  <script src="js/data_grammaire.js?v=1"></script>
+  <script src="js/data_lecture.js?v=1"></script>
+  <script src="js/data_presse.js?v=2"></script>
+  <script src="js/data_roles.js?v=1"></script>
+  <script src="js/data_roman.js?v=2"></script>
+  <script src="js/data_roman2.js?v=1"></script>
+  <script src="js/data_roman3.js?v=1"></script>
+  <script src="js/data_feuilleton2.js?v=1"></script>
+  <script src="js/data_niveau.js?v=1"></script>
+  <script src="js/data_expressions.js?v=1"></script>
+  <script src="js/data_patio.js?v=2"></script>
+  <script src="js/data_familles.js?v=1"></script>
+  <script src="js/data_nombres.js?v=1"></script>
+  <script src="js/data_lettres.js?v=1"></script>
+  <script src="js/data_culture.js?v=2"></script>
+  <script src="js/data_vie.js?v=1"></script>
+  <script src="js/app.js?v=11"></script>
+  <script src="js/theme.js?v=2"></script>
+  <script src="js/cartes.js?v=5"></script>
+  <script src="js/grammaire.js?v=3"></script>
+  <script src="js/jeux.js?v=3"></script>
+  <script src="js/lecture.js?v=6"></script>
+  <script src="js/progres.js?v=6"></script>
+  <script src="js/roman.js?v=3"></script>
+  <script src="js/presse.js?v=1"></script>
+  <script src="js/roles.js?v=2"></script>
+  <script src="js/niveau.js?v=1"></script>
+  <script src="js/parcours.js?v=4"></script>
+  <script src="js/bilan.js?v=1"></script>
+  <script src="js/dico.js?v=4"></script>
+  <script src="js/patio.js?v=5"></script>
+  <script src="js/feuilleton_video.js?v=4"></script>
+  <script src="js/resistent.js?v=3"></script>
+  <script src="js/familles.js?v=1"></script>
+  <script src="js/nombres.js?v=1"></script>
+  <script src="js/lettres.js?v=1"></script>
+  <script src="js/voix.js?v=1"></script>
+  <script src="js/culture.js?v=5"></script>
+  <script src="js/feuilleton2_video.js?v=1"></script>
+  <script src="js/vie.js?v=1"></script>
+  <script src="js/badges.js?v=3"></script>
+  <script src="js/accueil_scene.js?v=2"></script>
+  <script src="js/scenes_themes.js?v=3"></script>
+  <script src="js/bulle.js?v=1"></script>
+  <script>demarrer();</script>
+</body>
+</html>
